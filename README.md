@@ -63,4 +63,4 @@ The first version of C3IS is described in this paper:
 
 Version 2.0 (2026) is a new app written from scratch. It adds worldwide coverage, street-scale heat, floods, the comparison of years and the counts of people.
 
-Created by [Nail Beisekenov](https://nailbeisekenov.github.io).
+Created by [Nail Beisekenov](https://nailbeisekenov.com).

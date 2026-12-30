@@ -5,7 +5,7 @@
  * climate hazards (heat, heavy rain, drought, floods) and how many people live
  * in the affected places.
  *
- * Created by Nail Beisekenov, https://nailbeisekenov.github.io
+ * Created by Nail Beisekenov, https://nailbeisekenov.com
  * Paper about the first version: Levin et al. (2023), Remote Sensing 15(21), 5160,
  * https://doi.org/10.3390/rs15215160
  */
@@ -346,7 +346,7 @@ var side = ui.Panel({
       ],
       ui.Panel.Layout.flow('horizontal')
     ),
-    ui.Panel([link('Created by Nail Beisekenov', 'https://nailbeisekenov.github.io')], null, {margin: '0 0 16px'})
+    ui.Panel([link('Created by Nail Beisekenov', 'https://nailbeisekenov.com')], null, {margin: '0 0 16px'})
   ],
   style: {width: '340px'}
 });
