@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "C3IS: Community Climate Change Impact Service"
+authors:
+  - family-names: Beisekenov
+    given-names: Nail
+    orcid: "https://orcid.org/0000-0003-4014-2903"
+    affiliation: Texas A&M University
+repository-code: "https://github.com/beisekenovnail/C3IS"
+url: "https://nailbeisekenov.com/software/"
+keywords:
+  - Google Earth Engine
+  - climate hazards
+  - urban heat island
+  - remote sensing
+preferred-citation:
+  type: article
+  title: "Empowering Climate Resilience: Leveraging Cloud Computing and Big Data for Community Climate Change Impact Service (C3IS)"
+  authors:
+    - family-names: Levin
+      given-names: Eugene
+    - family-names: Beisekenov
+      given-names: Nail
+      orcid: "https://orcid.org/0000-0003-4014-2903"
+    - family-names: Wilson
+      given-names: Michael
+    - family-names: Sadenova
+      given-names: Marzhan
+    - family-names: Nabaweesi
+      given-names: Rosemary
+    - family-names: Nguyen
+      given-names: Long
+  journal: "Remote Sensing"
+  year: 2023
+  volume: 15
+  issue: 21
+  start: 5160
+  doi: "10.3390/rs15215160"
