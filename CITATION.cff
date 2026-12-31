@@ -9,6 +9,7 @@ authors:
     affiliation: Texas A&M University
 repository-code: "https://github.com/beisekenovnail/C3IS"
 url: "https://nailbeisekenov.com/software/"
+license: MIT
 keywords:
   - Google Earth Engine
   - climate hazards
